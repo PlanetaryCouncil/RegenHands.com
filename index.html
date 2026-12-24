@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RegenHands: planetary regeneration meets the AI jobs shift</title>
   <meta name="description" content="RegenHands connects people facing technological unemployment with meaningful, regenerative climate work. A project of Planetary Council and Solarpunk Estates.">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://regenhands.com/">
 
   <meta property="og:title" content="Planetary regeneration meets the AI jobs shift">
@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://regenhands.com/">
   <meta property="og:image" content="https://regenhands.com/handshake-social.jpg">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="1200">
+  <meta property="og:image:height" content="800">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,11 +23,11 @@
 
   <style>
     :root {
-      color-scheme: dark;
-      --ink: #f1f7ee;
-      --soft: #aebdb0;
-      --leaf: #b4e633;
-      --circuit: #5cc8ff;
+      color-scheme: light;
+      --ink: #10201a;
+      --soft: #4a5a51;
+      --leaf: #3b7a00;
+      --circuit: #0a6fc2;
       --display: "Barlow Condensed", "Avenir Next Condensed", "Arial Narrow", sans-serif;
     }
     * { box-sizing: border-box; margin: 0; }
@@ -36,7 +36,7 @@
       min-height: 100svh;
       display: flex;
       flex-direction: column;
-      background: #000;
+      background: #fff;
       color: var(--ink);
       font: 1.0625rem/1.55 Barlow, "Avenir Next", "Segoe UI", sans-serif;
       text-align: center;
@@ -56,14 +56,13 @@
     .name { font: 600 1.5rem/1 var(--display); }
     h1 {
       position: relative;
-      z-index: 1; /* the masked image would otherwise paint over it */
+      z-index: 1; /* sits over the empty top of the image */
       margin-top: 20px;
       padding: 0 20px;
       max-width: 15em;
       font: 600 clamp(2.25rem, 5vw, 3.5rem)/1.05 var(--display);
       text-wrap: balance;
     }
-    /* The arms run off both edges; on wide screens they fade into the black. */
     .hands {
       display: block;
       width: min(100%, max(560px, 88vh));
@@ -73,8 +72,6 @@
     @media (min-width: 561px) {
       .hands {
         margin-top: -36px;
-        -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 98.5%, transparent);
-        mask-image: linear-gradient(90deg, transparent, #000 7%, #000 98.5%, transparent);
       }
     }
     .pitch {
@@ -86,7 +83,6 @@
 
     footer {
       padding: 28px 20px 32px;
-      background: #0b150d;
       color: var(--soft);
     }
     .backers { max-width: 44rem; margin: 0 auto; text-wrap: balance; }
@@ -103,7 +99,7 @@
   <main>
     <p class="name">RegenHands</p>
     <h1>Planetary regeneration meets the AI jobs shift</h1>
-    <img class="hands" src="handshake.webp" width="1588" height="1060" fetchpriority="high"
+    <img class="hands" src="handshake-transparent.webp" width="1536" height="1024" fetchpriority="high"
          alt="A handshake between an arm of moss, roots and leaves, labelled Planetary regeneration and climate jobs, and a glowing circuit-board arm, labelled AI technological unemployment">
     <p class="pitch">As AI reshapes work, the planet needs millions of hands. We connect people facing technological unemployment with meaningful, regenerative climate work — building, growing, and restoring.</p>
   </main>
